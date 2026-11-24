@@ -1,0 +1,17 @@
+# Link check settings for CI (lycheeverse/lychee-action).
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+accept = ["200..=299", "429"]
+# These sites block automated clients (403 or a broken HTTP/2 handshake) but
+# load in a browser. They were last checked by hand in November 2026.
+exclude = [
+  "^https://fred\\.stlouisfed\\.org/",
+  "^https://www\\.sec\\.gov/",
+  "^https://www\\.bls\\.gov/",
+  "^https://data\\.imf\\.org/",
+  "^https://developer\\.etrade\\.com/",
+  "^https://www\\.benzinga\\.com/",
+  "^https://docs\\.glassnode\\.com/",
+]
