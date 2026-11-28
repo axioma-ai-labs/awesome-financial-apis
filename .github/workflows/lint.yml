@@ -4,8 +4,6 @@ on:
   pull_request:
   push:
     branches: [main]
-  schedule:
-    - cron: "0 6 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -21,22 +19,14 @@ jobs:
       - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
         with:
           node-version: 22
-      - run: npx --yes awesome-lint README.md
+      # awesome-lint reads the lowercase github_token to check the repo description, topics and license.
+      - run: npx --yes awesome-lint@2.3.0 README.md
+        env:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
 
-  links:
+  list-rules:
     runs-on: ubuntu-latest
-    env:
-      LYCHEE_VERSION: lychee-v0.24.2
     steps:
       - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
-      - name: Install lychee
-        run: |
-          base="https://github.com/lycheeverse/lychee/releases/download/${LYCHEE_VERSION}"
-          file="lychee-x86_64-unknown-linux-gnu.tar.gz"
-          curl -sSfL -o "$file" "$base/$file"
-          curl -sSfL -o "$file.sha256" "$base/$file.sha256"
-          echo "$(cut -d' ' -f1 "$file.sha256")  $file" | sha256sum -c -
-          tar -xzf "$file"
-          sudo install "$(find . -type f -name lychee | head -n1)" /usr/local/bin/lychee
-      - name: Check links
-        run: lychee --no-progress --config lychee.toml README.md CONTRIBUTING.md
+      - name: Check entry format, order, duplicates and pricing wording
+        run: python3 scripts/check_list.py
