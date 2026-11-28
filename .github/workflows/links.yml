@@ -35,17 +35,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: lychee --no-progress --config lychee.toml --format markdown --output lychee-report.md README.md CONTRIBUTING.md
       # On the weekly run, broken links open an issue, or update the open one, instead of only failing the run.
-      - name: Find the open broken-link issue
-        id: existing
+      - name: Open or update the broken-link issue
         if: failure() && steps.lychee.outcome == 'failure' && github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: echo "number=$(gh issue list --repo "$GITHUB_REPOSITORY" --label broken-link --state open --limit 1 --json number --jq '.[0].number // empty')" >> "$GITHUB_OUTPUT"
-      - name: Open or update the broken-link issue
-        if: failure() && steps.lychee.outcome == 'failure' && github.event_name != 'pull_request'
-        uses: peter-evans/create-issue-from-file@fca9117c27cdc29c6c4db3b86c48e4115a786710 # v6.0.0
-        with:
-          title: Broken links found by the weekly check
-          content-filepath: lychee-report.md
-          labels: broken-link
-          issue-number: ${{ steps.existing.outputs.number }}
+        run: |
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --label broken-link --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --repo "$GITHUB_REPOSITORY" --body-file lychee-report.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Broken links found by the weekly check" --label broken-link --body-file lychee-report.md
+          fi
