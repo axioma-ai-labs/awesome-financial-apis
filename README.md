@@ -1,7 +1,7 @@
 # Awesome Financial APIs [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 <p align="center">
-	<img src="assets/banner.webp" alt="A brass stock ticker under a glass dome with red eyes inside, paper tape trailing across a black desk">
+	<img src="assets/ticker.webp" alt="A brass stock ticker under a glass dome with red eyes, paper tape looping across a sunny desk">
 </p>
 
 > Stock market, crypto, on-chain, macro, news and brokerage APIs for developers, with free tiers and prices checked on each vendor's own pricing page.
