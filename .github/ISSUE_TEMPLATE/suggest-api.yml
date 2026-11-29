@@ -1,0 +1,49 @@
+name: Suggest an API
+description: Suggest a financial API or official MCP server for the list.
+title: "Add "
+labels: [suggestion]
+body:
+  - type: input
+    id: docs
+    attributes:
+      label: Docs link
+      description: The provider's own API documentation.
+    validations:
+      required: true
+  - type: input
+    id: pricing
+    attributes:
+      label: Pricing page
+      description: The vendor's pricing page, or "not published".
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Market Data
+        - Crypto Market Data
+        - On-chain and DeFi
+        - Fundamentals, Filings and Reference Data
+        - News, Sentiment and Alternative Data
+        - Macro and Economic
+        - FX and Commodities
+        - Stocks, Options and Multi-asset
+        - Crypto Exchanges and Prediction Markets
+        - Research APIs
+        - MCP Servers
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it offers
+      description: What data it covers, which interface it uses, and what sets it apart from APIs already on the list.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation
+      description: '"None", or how you are connected to the provider.'
+    validations:
+      required: true

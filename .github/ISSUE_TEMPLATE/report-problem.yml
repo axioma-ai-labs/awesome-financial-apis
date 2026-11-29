@@ -1,0 +1,32 @@
+name: Report a problem with an entry
+description: A broken link, a wrong price, a rename or a service that shut down.
+title: "Fix "
+labels: [correction]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The name of the API as it appears in the list.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Problem
+      options:
+        - Broken link
+        - Pricing is wrong
+        - Renamed or moved
+        - Shut down or no longer maintained
+        - Docs now need a login
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A link that shows the change, such as the vendor's pricing page, changelog or announcement.
+    validations:
+      required: true

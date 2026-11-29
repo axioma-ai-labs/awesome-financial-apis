@@ -1,0 +1,48 @@
+name: Links
+
+on:
+  pull_request:
+    paths: ["README.md", "CONTRIBUTING.md", "lychee.toml"]
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    env:
+      LYCHEE_VERSION: lychee-v0.24.2
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0
+      - name: Install lychee
+        run: |
+          base="https://github.com/lycheeverse/lychee/releases/download/${LYCHEE_VERSION}"
+          file="lychee-x86_64-unknown-linux-gnu.tar.gz"
+          curl -sSfL -o "$file" "$base/$file"
+          curl -sSfL -o "$file.sha256" "$base/$file.sha256"
+          echo "$(cut -d' ' -f1 "$file.sha256")  $file" | sha256sum -c -
+          tar -xzf "$file"
+          sudo install "$(find . -type f -name lychee | head -n1)" /usr/local/bin/lychee
+      - name: Check links
+        id: lychee
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: lychee --no-progress --config lychee.toml --format markdown --output lychee-report.md README.md CONTRIBUTING.md
+      # On the weekly run, broken links open an issue, or update the open one, instead of only failing the run.
+      - name: Open or update the broken-link issue
+        if: failure() && steps.lychee.outcome == 'failure' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --label broken-link --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --repo "$GITHUB_REPOSITORY" --body-file lychee-report.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Broken links found by the weekly check" --label broken-link --body-file lychee-report.md
+          fi

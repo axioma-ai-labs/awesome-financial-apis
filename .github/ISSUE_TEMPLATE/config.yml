@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribution guidelines
+    url: https://github.com/axioma-ai-labs/awesome-financial-apis/blob/main/CONTRIBUTING.md
+    about: What gets on the list, and the entry format.
