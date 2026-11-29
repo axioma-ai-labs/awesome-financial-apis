@@ -1,5 +1,9 @@
 # Awesome Financial APIs [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<p align="center">
+	<img src="assets/banner.webp" alt="A brass stock ticker under a glass dome with red eyes inside, paper tape trailing across a black desk">
+</p>
+
 > Stock market, crypto, on-chain, macro, news and brokerage APIs for developers, with free tiers and prices checked on each vendor's own pricing page.
 
 Maintained by the [NeuroAPI](https://neuroapi.neurobro.ai) team at [Neurobro](https://neurobro.ai). NeuroAPI plays by the same [rules](CONTRIBUTING.md#vendors) as every other entry, with no pinning and no special placement.
