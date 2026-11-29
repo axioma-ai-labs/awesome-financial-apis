@@ -15,4 +15,5 @@ exclude = [
   "^https://www\\.benzinga\\.com/",
   "^https://docs\\.glassnode\\.com/",
   "^https://cryptopanic\\.com/",
+  "^https://arkm\\.com/",
 ]

@@ -54,7 +54,7 @@ CI checks every pull request with [awesome-lint](https://github.com/sindresorhus
 ## How the list is kept accurate
 
 - A maintainer checks every new entry against the vendor's docs and pricing page before merging it. Research tools, including AI, can help find candidates, but they never add an entry or set a price.
-- Pricing is re-checked every month, and the date at the top of the README is the last full check.
+- Pricing is re-checked every month. Prices change often, so confirm them on the vendor's site before you build.
 - A weekly link check opens an issue for every broken link.
 - Maintainers reply to pull requests within 7 days. A pull request that waits on its author for more than 15 days may be closed.
 
