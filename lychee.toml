@@ -12,7 +12,6 @@ exclude = [
   "^https://www\\.bls\\.gov/",
   "^https://data\\.imf\\.org/",
   "^https://developer\\.etrade\\.com/",
-  "^https://www\\.benzinga\\.com/",
   "^https://docs\\.glassnode\\.com/",
   "^https://cryptopanic\\.com/",
   "^https://arkm\\.com/",
