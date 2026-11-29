@@ -16,4 +16,6 @@ exclude = [
   "^https://docs\\.glassnode\\.com/",
   "^https://cryptopanic\\.com/",
   "^https://arkm\\.com/",
+  # Serves its hosting provider's TLS certificate to CI runners, but loads in a browser.
+  "^https://datahelpdesk\\.worldbank\\.org/",
 ]
