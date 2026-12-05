@@ -107,6 +107,7 @@ _Financial news, social data, options flow and other alternative data._
 - [Benzinga APIs](https://docs.benzinga.com/) - Financial news, calendars, analyst ratings and market data feeds.
 - [CryptoPanic API](https://cryptopanic.com/developers/api/) - Aggregated crypto news with community voting via REST.
 - [Elfa AI](https://docs.elfa.ai/) - Crypto social data via REST, SDK and MCP, with x402 pay-per-call. Pricing: free trial (1,000 credits), then pay as you go from $20.
+- [FinHot](https://finhot.wangdada8208.xyz/en/agent) - Bilingual China and global financial news intelligence, clustered event timelines and reports via REST and MCP. Pricing: free, no key.
 - [Finlight](https://finlight.me/) - Financial news via REST, WebSocket and webhooks. Pricing: free tier (5,000 requests/mo, 12h delay), paid from $29/mo.
 - [LunarCrush API](https://lunarcrush.com/en/developers/api) - Social metrics for crypto and stocks via REST. Pricing: paid, from $90/mo.
 - [Marketaux](https://www.marketaux.com/) - Global financial news with entity tagging and sentiment via REST. Pricing: free tier (100 requests/day), paid from $29/mo.
