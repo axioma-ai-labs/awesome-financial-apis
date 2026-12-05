@@ -89,6 +89,7 @@ _Blockchain data, indexers, wallet analytics and DEX data._
 _Financial statements, regulatory filings and identifiers._
 
 - [Daloopa](https://docs.daloopa.com/docs/mcp) - Fundamental company data for analysts via API and an MCP server. Pricing: enterprise, contact sales.
+- [Edgrapi](https://edgrapi.com/docs) - SEC EDGAR filings, insider trades, 13F and XBRL fundamentals plus US contract, grant and lobbying data via REST and a remote MCP server. Pricing: free tier (50 credits), paid from $3/mo.
 - [Financial Datasets](https://www.financialdatasets.ai/) - US company fundamentals, insider trades and filing excerpts via REST, with an MCP server. Pricing: paid, from $200/mo, or $20 one-time for 1,000 requests.
 - [Fiscal.ai](https://docs.fiscal.ai/docs/api-reference) - Company financials, ratios and market data via REST and an MCP server, formerly FinChat.
 - [GLEIF API](https://www.gleif.org/en/lei-data/gleif-api) - Legal Entity Identifier (LEI) records and relationship data via REST. Pricing: free, no key.
