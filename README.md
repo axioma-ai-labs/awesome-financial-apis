@@ -134,6 +134,7 @@ _Official statistics from central banks, governments and international organizat
 
 _Exchange rates, metals and energy._
 
+- [AllRatesToday](https://allratestoday.com/docs/) - Live mid-market rates for 160+ currencies and official rates from 141 central banks and 68 tax and customs authorities via REST.
 - [ExchangeRate-API](https://www.exchangerate-api.com/) - Currency exchange rates and conversion via REST. Pricing: free tier (1,500 requests/mo), paid from $10/mo.
 - [Fixer](https://fixer.io/) - Foreign exchange rates and currency conversion via REST. Pricing: free tier (100 requests/mo), paid from $14.99/mo.
 - [Frankfurter](https://frankfurter.dev/) - Open-source API for reference exchange rates. Pricing: free, no key.
