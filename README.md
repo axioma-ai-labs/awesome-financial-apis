@@ -93,6 +93,7 @@ _Financial statements, regulatory filings and identifiers._
 - [Financial Datasets](https://www.financialdatasets.ai/) - US company fundamentals, insider trades and filing excerpts via REST, with an MCP server. Pricing: paid, from $200/mo, or $20 one-time for 1,000 requests.
 - [Fiscal.ai](https://docs.fiscal.ai/docs/api-reference) - Company financials, ratios and market data via REST and an MCP server, formerly FinChat.
 - [GLEIF API](https://www.gleif.org/en/lei-data/gleif-api) - Legal Entity Identifier (LEI) records and relationship data via REST. Pricing: free, no key.
+- [Kausate](https://docs.kausate.com/) - Company register data worldwide via REST: search, register reports, shareholders, UBOs, financials, official documents and change monitoring.
 - [OpenFIGI API](https://www.openfigi.com/api/overview) - Map financial instrument identifiers to FIGI codes via REST. Pricing: free, API key optional.
 - [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) - US company filings and XBRL financial data from data.sec.gov via REST. Pricing: free, no key.
 - [sec-api.io](https://sec-api.io/) - SEC filing search, full-text search and XBRL-to-JSON APIs. Pricing: free trial (100 calls), paid from $49/mo billed annually.
