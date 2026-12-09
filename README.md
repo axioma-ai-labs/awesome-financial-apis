@@ -152,6 +152,7 @@ _APIs that place orders. Most need an account with the broker or exchange._
 - [E*TRADE API](https://developer.etrade.com/home) - Market data, accounts and orders on E*TRADE.
 - [IG Trading API](https://labs.ig.com/) - CFD and spread betting on indices, forex, commodities and options via REST, with Lightstreamer streaming.
 - [Interactive Brokers API](https://www.interactivebrokers.com/campus/ibkr-api-page/webapi-doc/) - REST and WebSocket brokerage API for IBKR accounts, alongside the TWS API.
+- [Nyria REST API](https://docs.nyria.io/rest-api) - Sends alerts to a strategy and reads its positions, orders and fills over REST, with orders placed at a connected broker or on paper.
 - [OANDA v20 REST API](https://developer.oanda.com/rest-live-v20/introduction/) - Forex and CFD trading, pricing and account management via REST.
 - [Public API](https://public.com/api) - Stock and options trading on Public brokerage accounts.
 - [Saxo OpenAPI](https://www.developer.saxo/openapi/learn) - Multi-asset trading, portfolio and reference data via REST and streaming.
