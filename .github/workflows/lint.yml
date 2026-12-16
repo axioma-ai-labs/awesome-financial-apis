@@ -1,7 +1,7 @@
 name: Lint
 
+# deploy#1364 / deploy#1377: public repository, so GitHub-hosted by necessity (see links.yml); push to main or by hand only.
 on:
-  pull_request:
   push:
     branches: [main]
   workflow_dispatch:

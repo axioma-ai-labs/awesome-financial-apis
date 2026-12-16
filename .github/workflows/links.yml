@@ -1,10 +1,12 @@
 name: Links
 
+# deploy#1364 / deploy#1377: this repo is public, so the self-hosted runners cannot run it (the runner group refuses public
+# repositories, and a fork PR would run on our machines). That is why it stays on a GitHub-hosted runner, and why it is
+# kept off pull requests and off the weekly schedule: it runs on a push to main that touches the links, or by hand.
 on:
-  pull_request:
+  push:
+    branches: [main]
     paths: ["README.md", "CONTRIBUTING.md", "lychee.toml"]
-  schedule:
-    - cron: "0 6 * * 1"
   workflow_dispatch:
 
 permissions:
