@@ -218,6 +218,7 @@ _Official servers published by the data provider. Pricing follows the provider's
 - [Nansen MCP](https://docs.nansen.ai/mcp/overview) - Onchain analytics and smart-money data from Nansen, billed in API credits.
 - [NeuroAPI MCP](https://neuroapi.neurobro.ai/docs/mcp) - Remote server with one tool that runs the NeuroAPI research agent, built by this list's maintainers.
 - [Santiment MCP](https://academy.santiment.net/mcp-connector) - Hosted server with OAuth for on-chain, social and development metrics on crypto assets.
+- [SiftingIO MCP](https://sifting.io/integrations/mcp) - Read-only tools for real-time prices, historical bars, fundamentals and market calendars through a local MCP server.
 - [Token Terminal MCP](https://tokenterminal.com/docs/mcp/introduction) - Hosted server with one research tool for protocol and chain financial metrics, on every plan.
 - [Twelve Data MCP](https://twelvedata.com/docs/ai/mcp-server) - Hosted or self-run server for prices, indicators and fundamentals from Twelve Data.
 
