@@ -33,6 +33,7 @@ _Stocks, ETFs, options and indices._
 - [Databento](https://databento.com/docs) - Historical and live equities, futures and options data via API and flat files. Pricing: free credits ($125 on sign-up), then usage-based.
 - [EODHD](https://eodhd.com/financial-apis/) - End-of-day, intraday, fundamental and options data for global exchanges via REST. Pricing: free plan, paid from $19.99/mo.
 - [Financial Modeling Prep](https://site.financialmodelingprep.com/developer/docs) - Stock prices, financial statements, ratios and market data via REST.
+- [FinAPI](https://finapi-site.pages.dev) - Forex, cryptocurrency and China A-share quotes and OHLCV bars via REST and MCP. Pricing: free tier (500 requests/day), one-time credits from $9.
 - [Finnhub](https://finnhub.io/docs/api) - Stock quotes, company fundamentals, estimates and alternative data via REST and WebSocket. Pricing: free tier (60 calls/min), paid from $49.99/mo.
 - [Intrinio](https://docs.intrinio.com/documentation/api_v2/getting_started) - US stock, options and fundamentals data via REST, WebSocket and bulk downloads. Pricing: free trial, paid from $150/mo.
 - [Marketstack](https://marketstack.com/) - End-of-day, intraday and historical stock data for 70+ exchanges via REST. Pricing: free tier (100 requests/mo), paid from $9.99/mo.
