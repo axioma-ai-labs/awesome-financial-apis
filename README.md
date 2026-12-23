@@ -82,6 +82,7 @@ _Blockchain data, indexers, wallet analytics and DEX data._
 - [Santiment API](https://api.santiment.net/) - On-chain, social and development metrics for crypto assets via GraphQL. Pricing: free tier with an API key, paid from $49/mo.
 - [The Graph](https://thegraph.com/docs/en/) - Indexed on-chain data queried through GraphQL subgraphs. Pricing: free tier (100,000 queries/mo), then $2 per 100,000 queries.
 - [Token Terminal](https://tokenterminal.com/docs) - Financial and usage metrics for protocols and chains via REST. Pricing: enterprise, contact sales.
+- [Viper402](https://viper402.dev) - Pre-trade token and transaction safety checks for Solana and Base via REST and MCP, paid per call over x402. Pricing: free tier (15 calls/day, opt-in), paid from $0.01/call.
 - [Zerion API](https://developers.zerion.io/) - Wallet portfolios, DeFi positions, NFTs, transactions and PnL across EVM chains and Solana via REST. Pricing: free tier (2,000 requests/day), paid from $149/mo.
 
 ## 4. Fundamentals, Filings and Reference Data
