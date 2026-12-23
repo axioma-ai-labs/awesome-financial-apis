@@ -77,6 +77,7 @@ _Blockchain data, indexers, wallet analytics and DEX data._
 - [Glassnode API](https://docs.glassnode.com/) - On-chain and market metrics for Bitcoin, Ethereum and other assets via REST.
 - [GoldRush](https://goldrush.dev/docs/overview/) - Multichain balances, transactions and token data across 100+ chains via REST, formerly Covalent. Pricing: free trial (14 days), paid from $10/mo.
 - [Helius](https://www.helius.dev/docs) - Solana RPC, enhanced transaction and streaming APIs. Pricing: free plan (1M credits), paid from $49/mo.
+- [LASIIMOV Rug Check API](https://lasiimov.com/developers) - Rug-risk signs for DEX tokens and a daily log of Solana memecoin crashes via REST. Pricing: free, no key.
 - [Moralis](https://moralis.com/api/) - Wallet, token, NFT and DeFi data APIs across multiple chains. Pricing: paid, from $149/mo.
 - [Nansen API](https://docs.nansen.ai/) - Labeled-address, smart-money flow and token analytics via REST. Pricing: free plan with trial credits, paid from $49/mo billed annually, or pay per call via x402.
 - [Santiment API](https://api.santiment.net/) - On-chain, social and development metrics for crypto assets via GraphQL. Pricing: free tier with an API key, paid from $49/mo.
