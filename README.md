@@ -110,6 +110,7 @@ _Financial news, social data, options flow and other alternative data._
 - [Finlight](https://finlight.me/) - Financial news via REST, WebSocket and webhooks. Pricing: free tier (5,000 requests/mo, 12h delay), paid from $29/mo.
 - [LunarCrush API](https://lunarcrush.com/en/developers/api) - Social metrics for crypto and stocks via REST. Pricing: paid, from $90/mo.
 - [Marketaux](https://www.marketaux.com/) - Global financial news with entity tagging and sentiment via REST. Pricing: free tier (100 requests/day), paid from $29/mo.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Crypto news via a hosted MCP server. Pricing: free, no key.
 - [Quiver Quantitative](https://api.quiverquant.com/docs) - Congressional and insider trades, 13F holdings, lobbying, government contracts and other alternative data via REST. Pricing: paid, from $30/mo for personal use.
 - [Unusual Whales API](https://unusualwhales.com/public-api) - Options flow, dark pool, congressional trades and market data via REST and WebSocket. Pricing: paid, from $99/mo with a 7-day trial.
 
