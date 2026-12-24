@@ -67,6 +67,7 @@ _Blockchain data, indexers, wallet analytics and DEX data._
 - [Artemis](https://www.artemis.ai/docs/welcome/overview) - Onchain and financial metrics for chains and protocols via API.
 - [Birdeye API](https://data.birdeye.so/docs/getting-started) - Token, pair, wallet and OHLCV data for Solana and other chains via REST, plus WebSocket on paid plans. Pricing: free tier (30,000 compute units), paid from $39/mo.
 - [Bitquery](https://docs.bitquery.io/) - Real-time and historical on-chain data via GraphQL, streams and Kafka. Pricing: free trial (7 days), then paid plans.
+- [Carbium](https://carbium.sh/docs) - Solana RPC, DAS, WebSocket, Yellowstone gRPC and webhooks, plus token prices and quotes from an onchain router. Pricing: free plan (500K credits, once), paid from $20/mo.
 - [Codex](https://docs.codex.io/) - Real-time and historical token, pair and wallet data across chains via GraphQL. Pricing: free tier (10,000 compute units/mo, $1 one-time signup fee), paid from $360/mo.
 - [CryptoQuant API](https://docs.cryptoquant.com/) - On-chain, exchange flow and market indicators for crypto assets via REST. Pricing: free tier (10,000 API credits/mo), paid from $39/mo.
 - [DefiLlama API](https://api-docs.defillama.com/) - TVL, yields, stablecoin, volume and price data for DeFi protocols via REST. Pricing: free, no key, with a paid Pro plan for more endpoints.
