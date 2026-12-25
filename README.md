@@ -79,6 +79,7 @@ _Blockchain data, indexers, wallet analytics and DEX data._
 - [Helius](https://www.helius.dev/docs) - Solana RPC, enhanced transaction and streaming APIs. Pricing: free plan (1M credits), paid from $49/mo.
 - [Moralis](https://moralis.com/api/) - Wallet, token, NFT and DeFi data APIs across multiple chains. Pricing: paid, from $149/mo.
 - [Nansen API](https://docs.nansen.ai/) - Labeled-address, smart-money flow and token analytics via REST. Pricing: free plan with trial credits, paid from $49/mo billed annually, or pay per call via x402.
+- [PNL API](https://pnl.social/docs) - Named traders on Hyperliquid and Solana, their open positions and results, via REST, WebSocket and MCP. Pricing: free tier (500 calls/day), paid from $29/mo.
 - [Santiment API](https://api.santiment.net/) - On-chain, social and development metrics for crypto assets via GraphQL. Pricing: free tier with an API key, paid from $49/mo.
 - [The Graph](https://thegraph.com/docs/en/) - Indexed on-chain data queried through GraphQL subgraphs. Pricing: free tier (100,000 queries/mo), then $2 per 100,000 queries.
 - [Token Terminal](https://tokenterminal.com/docs) - Financial and usage metrics for protocols and chains via REST. Pricing: enterprise, contact sales.
