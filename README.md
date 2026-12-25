@@ -180,6 +180,7 @@ _APIs that place orders. Most need an account with the broker or exchange._
 - [OKX API](https://www.okx.com/docs-v5/en/) - Spot, margin and derivatives trading and market data via REST and WebSocket.
 - [Polymarket API](https://docs.polymarket.com/) - Prediction market data, order books and trading via REST and WebSocket.
 - [Robinhood Crypto Trading API](https://docs.robinhood.com/crypto/trading/) - Programmatic crypto trading and market data on Robinhood.
+- [Silent.Exchange API](https://silent.exchange/developers) - No-account crypto-to-crypto swaps across 1,100+ coins and networks: coin list, estimates, trade creation and status via REST.
 
 ## 9. AI and Research
 
