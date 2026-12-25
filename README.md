@@ -218,6 +218,7 @@ _Official servers published by the data provider. Pricing follows the provider's
 - [Kraken MCP](https://docs.kraken.com/home/mcp) - Local server shipped with the Kraken CLI for market data, paper trading and optional live trading.
 - [LunarCrush MCP](https://lunarcrush.com/en/developers/mcp) - Remote server for social and market data on crypto and stocks from LunarCrush, included in paid API plans.
 - [Massive MCP Server](https://massive.com/docs/ai-tools/quickstart) - Hosted or self-run server for stock, options, forex, futures and crypto data from Massive, formerly Polygon.io.
+- [MatchWire MCP](https://matchwire.win/docs/mcp/) - Hosted server that maps sports markets across Kalshi, Polymarket, Predict.fun and SX Bet; no prices, API key required. Pricing: free trial, paid from $99/mo.
 - [Nansen MCP](https://docs.nansen.ai/mcp/overview) - Onchain analytics and smart-money data from Nansen, billed in API credits.
 - [NeuroAPI MCP](https://neuroapi.neurobro.ai/docs/mcp) - Remote server with one tool that runs the NeuroAPI research agent, built by this list's maintainers.
 - [Santiment MCP](https://academy.santiment.net/mcp-connector) - Hosted server with OAuth for on-chain, social and development metrics on crypto assets.
