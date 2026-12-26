@@ -28,6 +28,7 @@ Maintained by the [NeuroAPI](https://neuroapi.neurobro.ai) team at [Neurobro](ht
 
 _Stocks, ETFs, options and indices._
 
+- [AI K-Stock Data](https://aikstockdata.com/en/api) - Daily settled prices, market caps and DART filings with receipt times for 2,774 KOSPI, KOSDAQ and KONEX stocks via REST and MCP. Pricing: free, no key.
 - [Alpaca Market Data API](https://docs.alpaca.markets/us/docs/about-market-data-api) - US stock, options and crypto market data via REST and WebSocket. Pricing: free Basic plan, paid from $99/mo.
 - [Alpha Vantage](https://www.alphavantage.co/documentation/) - Stock, forex, crypto, commodity and fundamental data with technical indicators via REST. Pricing: free tier (25 requests/day), paid from $49.99/mo.
 - [Databento](https://databento.com/docs) - Historical and live equities, futures and options data via API and flat files. Pricing: free credits ($125 on sign-up), then usage-based.
