@@ -114,6 +114,7 @@ _Financial news, social data, options flow and other alternative data._
 - [Marketaux](https://www.marketaux.com/) - Global financial news with entity tagging and sentiment via REST. Pricing: free tier (100 requests/day), paid from $29/mo.
 - [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Crypto news via a hosted MCP server. Pricing: free, no key.
 - [Quiver Quantitative](https://api.quiverquant.com/docs) - Congressional and insider trades, 13F holdings, lobbying, government contracts and other alternative data via REST. Pricing: paid, from $30/mo for personal use.
+- [Trifecta Signals](https://trifectasignals.com/api) - Free JSON feeds for a market sentiment score, breadth oscillator, consumer health data, inflation, credit conditions and Sharpe ratios via REST. Pricing: free, no key.
 - [Unusual Whales API](https://unusualwhales.com/public-api) - Options flow, dark pool, congressional trades and market data via REST and WebSocket. Pricing: paid, from $99/mo with a 7-day trial.
 
 ## 6. Macro and Economic
