@@ -223,6 +223,7 @@ _Official servers published by the data provider. Pricing follows the provider's
 - [Santiment MCP](https://academy.santiment.net/mcp-connector) - Hosted server with OAuth for on-chain, social and development metrics on crypto assets.
 - [SiftingIO MCP](https://sifting.io/integrations/mcp) - Read-only tools for real-time prices, historical bars, fundamentals and market calendars through a local MCP server.
 - [Token Terminal MCP](https://tokenterminal.com/docs/mcp/introduction) - Hosted server with one research tool for protocol and chain financial metrics, on every plan.
+- [Trifecta Signals MCP](https://docs.trifectasignals.com/api/mcp) - Hosted read-only server with 11 tools for sentiment and breadth, put/call ratios, VIX, credit and consumer health, inflation and Sharpe lookups. Pricing: free, no key.
 - [Twelve Data MCP](https://twelvedata.com/docs/ai/mcp-server) - Hosted or self-run server for prices, indicators and fundamentals from Twelve Data.
 
 ## Related Lists
