@@ -220,6 +220,7 @@ _Official servers published by the data provider. Pricing follows the provider's
 - [Massive MCP Server](https://massive.com/docs/ai-tools/quickstart) - Hosted or self-run server for stock, options, forex, futures and crypto data from Massive, formerly Polygon.io.
 - [Nansen MCP](https://docs.nansen.ai/mcp/overview) - Onchain analytics and smart-money data from Nansen, billed in API credits.
 - [NeuroAPI MCP](https://neuroapi.neurobro.ai/docs/mcp) - Remote server with one tool that runs the NeuroAPI research agent, built by this list's maintainers.
+- [R7Lab MCP](https://github.com/R7lab/r7lab-mcp-actors) - Hosted server with 18 tools for token safety, wallet audits, DeFi yields, gas, stablecoin pegs and prediction markets. Pricing: free tier (15 calls/hr, no key), pay-per-call via x402.
 - [Santiment MCP](https://academy.santiment.net/mcp-connector) - Hosted server with OAuth for on-chain, social and development metrics on crypto assets.
 - [SiftingIO MCP](https://sifting.io/integrations/mcp) - Read-only tools for real-time prices, historical bars, fundamentals and market calendars through a local MCP server.
 - [Token Terminal MCP](https://tokenterminal.com/docs/mcp/introduction) - Hosted server with one research tool for protocol and chain financial metrics, on every plan.
