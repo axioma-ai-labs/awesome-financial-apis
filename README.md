@@ -70,6 +70,7 @@ _Blockchain data, indexers, wallet analytics and DEX data._
 - [Codex](https://docs.codex.io/) - Real-time and historical token, pair and wallet data across chains via GraphQL. Pricing: free tier (10,000 compute units/mo, $1 one-time signup fee), paid from $360/mo.
 - [CryptoQuant API](https://docs.cryptoquant.com/) - On-chain, exchange flow and market indicators for crypto assets via REST. Pricing: free tier (10,000 API credits/mo), paid from $39/mo.
 - [DefiLlama API](https://api-docs.defillama.com/) - TVL, yields, stablecoin, volume and price data for DeFi protocols via REST. Pricing: free, no key, with a paid Pro plan for more endpoints.
+- [DexPaprika API](https://docs.dexpaprika.com/introduction) - DEX pool, token and OHLCV data across 30+ chains via REST, plus price streams over SSE.
 - [DexScreener API](https://docs.dexscreener.com/api/reference) - DEX pair, token and trading data across chains via REST. Pricing: free, no key.
 - [Dune API](https://docs.dune.com/api-reference/overview/introduction) - Run SQL queries over indexed onchain data and fetch the results. Pricing: free trial, paid from $75/mo.
 - [Etherscan API](https://docs.etherscan.io/) - Block explorer data for Ethereum and other EVM chains via REST. Pricing: free tier (100,000 calls/day), paid from $49/mo.
