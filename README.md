@@ -89,6 +89,7 @@ _Blockchain data, indexers, wallet analytics and DEX data._
 
 _Financial statements, regulatory filings and identifiers._
 
+- [ArgusFA](https://www.argusfa.com/docs/) - Cited SEC EDGAR 10-K/10-Q/8-K/13F filings, Congressional PTR ranges and US macro data via REST, remote MCP and CLI. Pricing: free tier (25 calls/day), paid from $9.99/mo.
 - [Daloopa](https://docs.daloopa.com/docs/mcp) - Fundamental company data for analysts via API and an MCP server. Pricing: enterprise, contact sales.
 - [Edgrapi](https://edgrapi.com/docs) - SEC EDGAR filings, insider trades, 13F and XBRL fundamentals plus US contract, grant and lobbying data via REST and a remote MCP server. Pricing: free tier (50 credits), paid from $3/mo.
 - [Equibles](https://equibles.com/docs) - SEC filings, financial statements, earnings call transcripts, 13F and insider data via REST and a remote MCP server. Pricing: free tier (100 requests/day), paid from $14.99/mo.
